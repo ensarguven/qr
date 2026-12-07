@@ -1,0 +1,2 @@
+# qr
+QR konum sayfaları
